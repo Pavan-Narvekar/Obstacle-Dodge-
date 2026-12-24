@@ -1,0 +1,20 @@
+using UnityEngine;
+
+public class Mover : MonoBehaviour
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] public float moveSpeed = 10;
+    void Start() 
+    {
+        transform.Translate(1,1,1);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        float xValue = Input.GetAxis("Horizontal") * Time.deltaTime * moveSpeed;
+        float yValue = 0;
+        float zValue = Input.GetAxis("Vertical") * Time.deltaTime * moveSpeed;
+        transform.Translate(xValue,yValue,zValue);
+    }
+} 
