@@ -6,7 +6,7 @@ public class Mover : MonoBehaviour
     [SerializeField] public float moveSpeed = 10;
     void Start() 
     {
-        transform.Translate(1,1,1);
+        transform.Translate(0,0.25f,0);
     }
 
     // Update is called once per frame
