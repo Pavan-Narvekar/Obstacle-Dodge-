@@ -31,4 +31,27 @@ Started by creating the basic objects required for the game:
 - Understanding camera Follow and Hard Look At properties.
 - Using walls and environmental boundaries to define the playable area.
 
+### 3. Physics, Collision Detection & Object Interaction
+- Added a **Rigidbody component** to the Player to enable physics-based movement and interaction with the game environment.
+- Configured collision physics using Unity's **Collider components** to detect and handle interactions between the player and other objects.
+- Organized the Player script by separating functionality into individual methods for improved code readability and maintainability.
+- Created a separate C# script named `ObjectHit` and attached it to the walls and obstacles.
+- Implemented Unity's `OnCollisionEnter()` method in the `ObjectHit` script to detect collisions with the player.
+- Added collision-based visual feedback by changing the color of walls and obstacles when the player collides with them.
+
+## Concepts Learned
+- Creating and organizing basic game objects.
+- Understanding the structure of a game environment.
+- Implementing player movement using Unity's Legacy Input System.
+- Working with Cinemachine for camera control.
+- Understanding camera Follow and Hard Look At properties.
+- Using walls and environmental boundaries to define the playable area.
+- Understanding Unity's Rigidbody component and physics-based interactions.
+- Working with Collider components and collision detection.
+- Using `OnCollisionEnter()` to detect collisions between game objects.
+- Organizing scripts using separate methods for better code structure.
+- Creating reusable scripts to handle object interactions.
+- Accessing components using `GetComponent<MeshRenderer>()` and modifying material colors dynamically through C#.
+
+
 *More updates will be added as development progresses.*

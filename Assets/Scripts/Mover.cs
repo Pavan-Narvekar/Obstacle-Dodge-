@@ -7,10 +7,23 @@ public class Mover : MonoBehaviour
     void Start() 
     {
         transform.Translate(0,0.25f,0);
+        PrintInstructions();
     }
 
     // Update is called once per frame
     void Update()
+    { 
+        PlayerMovement();
+    }
+
+    void PrintInstructions()
+    {
+        Debug.Log("Welcome to the game!");
+        Debug.Log("Move using wasd");
+        Debug.Log("Dont collide!");
+    }
+
+    void PlayerMovement()
     {
         float xValue = Input.GetAxis("Horizontal") * Time.deltaTime * moveSpeed;
         float yValue = 0;
