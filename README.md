@@ -53,5 +53,13 @@ Started by creating the basic objects required for the game:
 - Creating reusable scripts to handle object interactions.
 - Accessing components using `GetComponent<MeshRenderer>()` and modifying material colors dynamically through C#.
 
+### 4. Collision Detection & Scoring
+- Implemented collision detection for the player.
+- Created and attached a **Score Script** to the player to track the number of collisions.
+- Established a collision-counting mechanism to monitor player interactions with objects in the game environment.
+
+**What I Learned:**
+- Using C# scripts to track collisions.
+- Attaching scripts to GameObjects and accessing their components.
 
 *More updates will be added as development progresses.*
