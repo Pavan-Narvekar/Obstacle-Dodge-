@@ -62,4 +62,15 @@ Started by creating the basic objects required for the game:
 - Using C# scripts to track collisions.
 - Attaching scripts to GameObjects and accessing their components.
 
+### 5. Falling Obstacles & Time-Based Events
+- Introduced a falling obstacle into the game environment.
+- Created a dedicated C# script to control the obstacle's falling behaviour.
+- Implemented a time-based trigger using Unity's `Time.time` property to make the obstacle fall after a specified time interval.
+
+**What I Learned:**
+- Working with Unity's `Time.time` property.
+- Implementing time-based events in game development.
+- Controlling GameObject behaviour through C# scripts.
+- Creating dynamic obstacles to introduce challenges into gameplay.
+
 *More updates will be added as development progresses.*
